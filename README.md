@@ -107,3 +107,4 @@ Every step, including the code, the cleaning decisions and the statistics, is do
 | `tableau_*.csv` | Summary tables used to build the Tableau charts |
 
 > The 12 raw Divvy CSV files are not included because of their size. They can be downloaded from the [Divvy trip data page](https://divvy-tripdata.s3.amazonaws.com/index.html).
+🎓 [Google Data Analytics Professional Certificate (verified on Credly)](https://www.credly.com/badges/c02e770e-bfef-4f3d-bedd-089bcabdb6b9/public_url)
